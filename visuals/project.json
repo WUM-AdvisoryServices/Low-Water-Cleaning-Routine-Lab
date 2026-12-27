@@ -1,0 +1,52 @@
+{
+  "project": "Low-Water Cleaning Routine Lab",
+  "audience": "Facility cleaning teams and supervising staff at two proposed partner sites",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "The pilot plan specifies two matched observation periods. Dates and local priority months are pending partner confirmation.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    6
+  ],
+  "demographics": {
+    "source": "PILOT_PLAN.md and FIELD_GUIDE.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target roles",
+        "categories": [
+          {
+            "label": "Facility cleaning staff",
+            "percent": null
+          },
+          {
+            "label": "Delivery and records staff",
+            "percent": null
+          },
+          {
+            "label": "Authorized local contact",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Setting",
+        "categories": [
+          {
+            "label": "Two partner facilities with comparable rooms",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
